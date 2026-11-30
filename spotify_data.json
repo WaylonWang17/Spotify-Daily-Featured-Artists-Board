@@ -1,19 +1,22 @@
 [
   {
-    "followers": 7886544,
-    "genre": "soul",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/3KV3p5EY4AvKxOlhGHORLg",
-    "id": "3KV3p5EY4AvKxOlhGHORLg",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb8ddeab89a67542470e2631c8",
-    "name": "Jeremih",
+    "followers": 2440307,
+    "genre": "punk",
+    "genres": [
+      "metalcore",
+      "metal"
+    ],
+    "href": "https://open.spotify.com/artist/6MwPCCR936cYfM1dLsGVnl",
+    "id": "6MwPCCR936cYfM1dLsGVnl",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebacf2f5e02232e0aeb176be50",
+    "name": "Motionless In White",
     "top_track": {
-      "href": "https://open.spotify.com/track/4NpDZPwSXmL0cCTaJuVrCw",
-      "name": "Birthday Sex"
+      "href": "https://open.spotify.com/track/0YZEYxd1oiqZRFhnnmTKKi",
+      "name": "Another Life"
     }
   },
   {
-    "followers": 47366045,
+    "followers": 47387866,
     "genre": "latin",
     "genres": [
       "latin pop"
@@ -25,6 +28,19 @@
     "top_track": {
       "href": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
       "name": "Dai Dai"
+    }
+  },
+  {
+    "followers": 7225488,
+    "genre": "country",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump",
+    "id": "33qOK5uJ8AR2xuQQAhHump",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb36eb08698aa7794372c97b97",
+    "name": "Teddy Swims",
+    "top_track": {
+      "href": "https://open.spotify.com/track/17phhZDn6oGtzMe56NuWvj",
+      "name": "Lose Control"
     }
   }
 ]
