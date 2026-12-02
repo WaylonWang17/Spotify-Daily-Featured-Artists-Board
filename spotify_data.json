@@ -1,46 +1,46 @@
 [
   {
-    "followers": 2440307,
-    "genre": "punk",
+    "followers": 1575541,
+    "genre": "dance",
     "genres": [
-      "metalcore",
-      "metal"
+      "french house",
+      "new rave"
     ],
-    "href": "https://open.spotify.com/artist/6MwPCCR936cYfM1dLsGVnl",
-    "id": "6MwPCCR936cYfM1dLsGVnl",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebacf2f5e02232e0aeb176be50",
-    "name": "Motionless In White",
+    "href": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N",
+    "id": "1gR0gsQYfi6joyO1dlp76N",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb31f6a05c867dce1ef426c2e0",
+    "name": "Justice",
     "top_track": {
-      "href": "https://open.spotify.com/track/0YZEYxd1oiqZRFhnnmTKKi",
-      "name": "Another Life"
+      "href": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+      "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard \u0026 the Lizard Wizard) [From GTAVI: Original Score]"
     }
   },
   {
-    "followers": 47387866,
-    "genre": "latin",
-    "genres": [
-      "latin pop"
-    ],
-    "href": "https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp",
-    "id": "0EmeFodog0BfCgMzAIvKQp",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb17f15f351cba70561ad8bcac",
-    "name": "Shakira",
-    "top_track": {
-      "href": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
-      "name": "Dai Dai"
-    }
-  },
-  {
-    "followers": 7225488,
-    "genre": "country",
+    "followers": 170,
+    "genre": "rap",
     "genres": [],
-    "href": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump",
-    "id": "33qOK5uJ8AR2xuQQAhHump",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb36eb08698aa7794372c97b97",
-    "name": "Teddy Swims",
+    "href": "https://open.spotify.com/artist/7qXUwXwFZpEgF0xpSCuVGq",
+    "id": "7qXUwXwFZpEgF0xpSCuVGq",
+    "image": "https://i.scdn.co/image/ab67616d0000b2736ab0ea886a7a62f0a29073d9",
+    "name": "Neovaldo Paulo",
     "top_track": {
-      "href": "https://open.spotify.com/track/17phhZDn6oGtzMe56NuWvj",
-      "name": "Lose Control"
+      "href": "https://open.spotify.com/track/3SWKtWbPEgQt2BEG3NhJRw",
+      "name": "Suka Satana"
+    }
+  },
+  {
+    "followers": 5396357,
+    "genre": "j-pop",
+    "genres": [
+      "j-pop"
+    ],
+    "href": "https://open.spotify.com/artist/6bDWAcdtVR3WHz2xtiIPUi",
+    "id": "6bDWAcdtVR3WHz2xtiIPUi",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebadf53c59da1a6d161a55f6d4",
+    "name": "Fujii Kaze",
+    "top_track": {
+      "href": "https://open.spotify.com/track/0o9zmvc5f3EFApU52PPIyW",
+      "name": "Shinunoga E-Wa"
     }
   }
 ]
