@@ -1,46 +1,50 @@
 [
   {
-    "followers": 1575541,
-    "genre": "dance",
+    "followers": 1274017,
+    "genre": "blues",
     "genres": [
-      "french house",
-      "new rave"
+      "retro soul"
     ],
-    "href": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N",
-    "id": "1gR0gsQYfi6joyO1dlp76N",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb31f6a05c867dce1ef426c2e0",
-    "name": "Justice",
+    "href": "https://open.spotify.com/artist/6eU0jV2eEZ8XTM7EmlguK6",
+    "id": "6eU0jV2eEZ8XTM7EmlguK6",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb39d27eaedd0adde305e9c98f",
+    "name": "Black Pumas",
     "top_track": {
-      "href": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
-      "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard \u0026 the Lizard Wizard) [From GTAVI: Original Score]"
+      "href": "https://open.spotify.com/track/6d4FWjx72iuRWzn1HwywLK",
+      "name": "Colors"
     }
   },
   {
-    "followers": 170,
-    "genre": "rap",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/7qXUwXwFZpEgF0xpSCuVGq",
-    "id": "7qXUwXwFZpEgF0xpSCuVGq",
-    "image": "https://i.scdn.co/image/ab67616d0000b2736ab0ea886a7a62f0a29073d9",
-    "name": "Neovaldo Paulo",
+    "followers": 473743,
+    "genre": "reggae",
+    "genres": [
+      "reggae rock",
+      "reggae",
+      "reggae pop"
+    ],
+    "href": "https://open.spotify.com/artist/0q9lPhJHW5R9J7RXIJRbTk",
+    "id": "0q9lPhJHW5R9J7RXIJRbTk",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb49ef0889fd828e42fca0932c",
+    "name": "Iration",
     "top_track": {
-      "href": "https://open.spotify.com/track/3SWKtWbPEgQt2BEG3NhJRw",
-      "name": "Suka Satana"
+      "href": "https://open.spotify.com/track/0KtKac3tvjeGjg6FXcUy7X",
+      "name": "Time Bomb"
     }
   },
   {
-    "followers": 5396357,
-    "genre": "j-pop",
+    "followers": 984416,
+    "genre": "classical",
     "genres": [
-      "j-pop"
+      "classical piano",
+      "classical"
     ],
-    "href": "https://open.spotify.com/artist/6bDWAcdtVR3WHz2xtiIPUi",
-    "id": "6bDWAcdtVR3WHz2xtiIPUi",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebadf53c59da1a6d161a55f6d4",
-    "name": "Fujii Kaze",
+    "href": "https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2",
+    "id": "1385hLNbrnbCJGokfH2ac2",
+    "image": "https://i.scdn.co/image/9ec531e3712e68c72ae3cf06f17e4055a615c4bf",
+    "name": "Franz Liszt",
     "top_track": {
-      "href": "https://open.spotify.com/track/0o9zmvc5f3EFApU52PPIyW",
-      "name": "Shinunoga E-Wa"
+      "href": "https://open.spotify.com/track/5qrNvWGqU4HToSj1B3x5bM",
+      "name": "Liebesträume, S. 541: No. 3, Oh Lieb, so lang du lieben kannst"
     }
   }
 ]
