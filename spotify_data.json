@@ -1,50 +1,44 @@
 [
   {
-    "followers": 1274017,
-    "genre": "blues",
+    "followers": 2937184,
+    "genre": "jazz",
     "genres": [
-      "retro soul"
+      "vocal jazz",
+      "jazz",
+      "swing music",
+      "big band",
+      "christmas"
     ],
-    "href": "https://open.spotify.com/artist/6eU0jV2eEZ8XTM7EmlguK6",
-    "id": "6eU0jV2eEZ8XTM7EmlguK6",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb39d27eaedd0adde305e9c98f",
-    "name": "Black Pumas",
+    "href": "https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz",
+    "id": "5V0MlUE1Bft0mbLlND7FJz",
+    "image": "https://i.scdn.co/image/3c1d23141059785c8a863137d176319329dc17ef",
+    "name": "Ella Fitzgerald",
     "top_track": {
-      "href": "https://open.spotify.com/track/6d4FWjx72iuRWzn1HwywLK",
-      "name": "Colors"
+      "href": "https://open.spotify.com/track/65irrLqfCMRiO3p87P4C0D",
+      "name": "Frosty The Snowman"
     }
   },
   {
-    "followers": 473743,
-    "genre": "reggae",
-    "genres": [
-      "reggae rock",
-      "reggae",
-      "reggae pop"
-    ],
-    "href": "https://open.spotify.com/artist/0q9lPhJHW5R9J7RXIJRbTk",
-    "id": "0q9lPhJHW5R9J7RXIJRbTk",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb49ef0889fd828e42fca0932c",
-    "name": "Iration",
+    "followers": 6018544,
+    "genre": "punk",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX",
+    "id": "6TIYQ3jFPwQSRmorSezPxX",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb85e7615a199f8b17fabfcd61",
+    "name": "mgk",
     "top_track": {
-      "href": "https://open.spotify.com/track/0KtKac3tvjeGjg6FXcUy7X",
-      "name": "Time Bomb"
+      "href": "https://open.spotify.com/track/0vrWrwDcDb78lyHyFTvxx2",
+      "name": "cliché"
     }
   },
   {
-    "followers": 984416,
-    "genre": "classical",
-    "genres": [
-      "classical piano",
-      "classical"
-    ],
-    "href": "https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2",
-    "id": "1385hLNbrnbCJGokfH2ac2",
-    "image": "https://i.scdn.co/image/9ec531e3712e68c72ae3cf06f17e4055a615c4bf",
-    "name": "Franz Liszt",
-    "top_track": {
-      "href": "https://open.spotify.com/track/5qrNvWGqU4HToSj1B3x5bM",
-      "name": "Liebesträume, S. 541: No. 3, Oh Lieb, so lang du lieben kannst"
-    }
+    "followers": 65,
+    "genre": "rap",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/4ANS1ArQnz5zOpjVwzDfku",
+    "id": "4ANS1ArQnz5zOpjVwzDfku",
+    "image": "",
+    "name": "Squad Sui",
+    "top_track": null
   }
 ]
