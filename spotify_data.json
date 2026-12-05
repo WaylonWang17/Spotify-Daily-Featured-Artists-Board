@@ -1,44 +1,46 @@
 [
   {
-    "followers": 2937184,
-    "genre": "jazz",
-    "genres": [
-      "vocal jazz",
-      "jazz",
-      "swing music",
-      "big band",
-      "christmas"
-    ],
-    "href": "https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz",
-    "id": "5V0MlUE1Bft0mbLlND7FJz",
-    "image": "https://i.scdn.co/image/3c1d23141059785c8a863137d176319329dc17ef",
-    "name": "Ella Fitzgerald",
+    "followers": 8072217,
+    "genre": "indie",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp",
+    "id": "57vWImR43h4CaDao012Ofp",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb7e3150cffbfda40c6eaf28dd",
+    "name": "Steve Lacy",
     "top_track": {
-      "href": "https://open.spotify.com/track/65irrLqfCMRiO3p87P4C0D",
-      "name": "Frosty The Snowman"
+      "href": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8",
+      "name": "oh yeah?"
     }
   },
   {
-    "followers": 6018544,
-    "genre": "punk",
+    "followers": 36,
+    "genre": "alternative",
     "genres": [],
-    "href": "https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX",
-    "id": "6TIYQ3jFPwQSRmorSezPxX",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb85e7615a199f8b17fabfcd61",
-    "name": "mgk",
-    "top_track": {
-      "href": "https://open.spotify.com/track/0vrWrwDcDb78lyHyFTvxx2",
-      "name": "cliché"
-    }
-  },
-  {
-    "followers": 65,
-    "genre": "rap",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/4ANS1ArQnz5zOpjVwzDfku",
-    "id": "4ANS1ArQnz5zOpjVwzDfku",
+    "href": "https://open.spotify.com/artist/4kjS5eC0smSDzKaTxgAGPW",
+    "id": "4kjS5eC0smSDzKaTxgAGPW",
     "image": "",
-    "name": "Squad Sui",
-    "top_track": null
+    "name": "Take My Chances",
+    "top_track": {
+      "href": "https://open.spotify.com/track/56WZHeCZwY2RXf2fQHOQbR",
+      "name": "Handy With The Tongue Sword"
+    }
+  },
+  {
+    "followers": 1276471,
+    "genre": "country",
+    "genres": [
+      "red dirt",
+      "texas country",
+      "country",
+      "country rock"
+    ],
+    "href": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ",
+    "id": "1Tie3AZgLQZqYEp8Fv4zOZ",
+    "image": "https://i.scdn.co/image/ab6761610000e5eba97bb29dfad70e6f956f8bc1",
+    "name": "Koe Wetzel",
+    "top_track": {
+      "href": "https://open.spotify.com/track/0j7cf4wWPAvvvLPbCA6nBC",
+      "name": "Jaded (feat. Ella Langley)"
+    }
   }
 ]
