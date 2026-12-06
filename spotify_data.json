@@ -1,46 +1,49 @@
 [
   {
-    "followers": 8072217,
-    "genre": "indie",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp",
-    "id": "57vWImR43h4CaDao012Ofp",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb7e3150cffbfda40c6eaf28dd",
-    "name": "Steve Lacy",
-    "top_track": {
-      "href": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8",
-      "name": "oh yeah?"
-    }
-  },
-  {
-    "followers": 36,
-    "genre": "alternative",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/4kjS5eC0smSDzKaTxgAGPW",
-    "id": "4kjS5eC0smSDzKaTxgAGPW",
-    "image": "",
-    "name": "Take My Chances",
-    "top_track": {
-      "href": "https://open.spotify.com/track/56WZHeCZwY2RXf2fQHOQbR",
-      "name": "Handy With The Tongue Sword"
-    }
-  },
-  {
-    "followers": 1276471,
-    "genre": "country",
+    "followers": 25386916,
+    "genre": "pop",
     "genres": [
-      "red dirt",
-      "texas country",
-      "country",
-      "country rock"
+      "k-pop",
+      "noise music"
     ],
-    "href": "https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ",
-    "id": "1Tie3AZgLQZqYEp8Fv4zOZ",
-    "image": "https://i.scdn.co/image/ab6761610000e5eba97bb29dfad70e6f956f8bc1",
-    "name": "Koe Wetzel",
+    "href": "https://open.spotify.com/artist/2dIgFjalVxs4ThymZ67YCE",
+    "id": "2dIgFjalVxs4ThymZ67YCE",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb91be1e574fd2e0992f94decb",
+    "name": "Stray Kids",
     "top_track": {
-      "href": "https://open.spotify.com/track/0j7cf4wWPAvvvLPbCA6nBC",
-      "name": "Jaded (feat. Ella Langley)"
+      "href": "https://open.spotify.com/track/7AN7dJCtHqbL7f76QGyraa",
+      "name": "This \u0026 That"
+    }
+  },
+  {
+    "followers": 2773384,
+    "genre": "r\u0026b",
+    "genres": [
+      "latin r\u0026b",
+      "latin indie"
+    ],
+    "href": "https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF",
+    "id": "6XTGKOV9jceQ6f67lnhpbF",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebbb08dec9f048a83643a0ea72",
+    "name": "LATIN MAFIA",
+    "top_track": {
+      "href": "https://open.spotify.com/track/5B579RUazOpBcuxjTZWnMs",
+      "name": "Te Estoy Correteando"
+    }
+  },
+  {
+    "followers": 868066,
+    "genre": "classical",
+    "genres": [
+      "score"
+    ],
+    "href": "https://open.spotify.com/artist/57nPqD7z62gDdq37US9XJR",
+    "id": "57nPqD7z62gDdq37US9XJR",
+    "image": "https://i.scdn.co/image/ab6761610000e5eba056b2ecc1a70ab57cdcc10b",
+    "name": "Arcane",
+    "top_track": {
+      "href": "https://open.spotify.com/track/3CIyK1V4JEJkg02E4EJnDl",
+      "name": "Enemy (with JID) - from the series Arcane League of Legends"
     }
   }
 ]
