@@ -1,48 +1,45 @@
 [
   {
-    "followers": 13883530,
-    "genre": "hip hop",
+    "followers": 801785,
+    "genre": "indie",
     "genres": [],
-    "href": "https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk",
-    "id": "4r63FhuTkUYltbVAg5TQnk",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb3552638b88297e6ec45a3934",
-    "name": "DaBaby",
+    "href": "https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d",
+    "id": "0NB5HROxc8dDBXpkIi1v3d",
+    "image": "https://i.scdn.co/image/ab6761610000e5eba9dae97c76ed2b476d75a1b1",
+    "name": "Remi Wolf",
     "top_track": {
-      "href": "https://open.spotify.com/track/5nujrmhLynf4yMoMtj8AQF",
-      "name": "Levitating (feat. DaBaby)"
+      "href": "https://open.spotify.com/track/0Rxs96nQeboThWCNzP4H0c",
+      "name": "Champagne"
     }
   },
   {
-    "followers": 1086227,
-    "genre": "soul",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/6PvvGcCY2XtUcSRld1Wilr",
-    "id": "6PvvGcCY2XtUcSRld1Wilr",
-    "image": "https://i.scdn.co/image/ab6772690000c46c3f22dcab715891ad4e39da71",
-    "name": "Silk Sonic",
-    "top_track": {
-      "href": "https://open.spotify.com/track/02VBYrHfVwfEWXk5DXyf0T",
-      "name": "Leave The Door Open"
-    }
-  },
-  {
-    "followers": 31721870,
-    "genre": "latin",
+    "followers": 1366986,
+    "genre": "reggae",
     "genres": [
-      "corrido",
-      "corridos tumbados",
-      "corridos bélicos",
-      "música mexicana",
-      "sad sierreño",
-      "banda"
+      "reggae rock",
+      "funk rock",
+      "rap rock"
     ],
-    "href": "https://open.spotify.com/artist/12GqGscKJx3aE4t07u7eVZ",
-    "id": "12GqGscKJx3aE4t07u7eVZ",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebe5283f5b671cf618b82a2696",
-    "name": "Peso Pluma",
+    "href": "https://open.spotify.com/artist/41Q0HrwWBtuUkJc7C1Rp6K",
+    "id": "41Q0HrwWBtuUkJc7C1Rp6K",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb16b06f19229dc1ceb654a250",
+    "name": "311",
     "top_track": {
-      "href": "https://open.spotify.com/track/136BeIIoBGrrU9fI1jbcDR",
-      "name": "daño"
+      "href": "https://open.spotify.com/track/6Fe3Flc9SjE03pqwD6PVQl",
+      "name": "Amber"
+    }
+  },
+  {
+    "followers": 83,
+    "genre": "rap",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/6ZZtQbYY3XORHN4szoFkdQ",
+    "id": "6ZZtQbYY3XORHN4szoFkdQ",
+    "image": "",
+    "name": "Gene Ramey",
+    "top_track": {
+      "href": "https://open.spotify.com/track/6fB1hsqY8nqXeelhybKDiQ",
+      "name": "St. James Infirmary"
     }
   }
 ]
