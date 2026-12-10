@@ -1,45 +1,53 @@
 [
   {
-    "followers": 801785,
-    "genre": "indie",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d",
-    "id": "0NB5HROxc8dDBXpkIi1v3d",
-    "image": "https://i.scdn.co/image/ab6761610000e5eba9dae97c76ed2b476d75a1b1",
-    "name": "Remi Wolf",
+    "followers": 158411,
+    "genre": "classical",
+    "genres": [
+      "orchestral",
+      "classical"
+    ],
+    "href": "https://open.spotify.com/artist/2oQJQUIpJFFnfKvHJA0xBu",
+    "id": "2oQJQUIpJFFnfKvHJA0xBu",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb8c6007c4950dd2361e50be9a",
+    "name": "The City of Prague Philharmonic Orchestra",
     "top_track": {
-      "href": "https://open.spotify.com/track/0Rxs96nQeboThWCNzP4H0c",
-      "name": "Champagne"
+      "href": "https://open.spotify.com/track/5agC6bxSxjqbu1Rt9dQmbg",
+      "name": "Somewhere in My Memory"
     }
   },
   {
-    "followers": 1366986,
+    "followers": 3787213,
+    "genre": "country",
+    "genres": [
+      "country",
+      "classic country",
+      "acoustic country",
+      "honky tonk"
+    ],
+    "href": "https://open.spotify.com/artist/0XKOBt59crntr7HQXXO8Yz",
+    "id": "0XKOBt59crntr7HQXXO8Yz",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb3ef457349ecbd1285b4a0d81",
+    "name": "Brooks \u0026 Dunn",
+    "top_track": {
+      "href": "https://open.spotify.com/track/2M38X60UJnupGPbFTkVPNQ",
+      "name": "Neon Moon"
+    }
+  },
+  {
+    "followers": 353446,
     "genre": "reggae",
     "genres": [
-      "reggae rock",
-      "funk rock",
-      "rap rock"
+      "dancehall",
+      "shatta",
+      "moombahton"
     ],
-    "href": "https://open.spotify.com/artist/41Q0HrwWBtuUkJc7C1Rp6K",
-    "id": "41Q0HrwWBtuUkJc7C1Rp6K",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb16b06f19229dc1ceb654a250",
-    "name": "311",
+    "href": "https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA",
+    "id": "5I8OAPN5jY1wvHwpnsRRsA",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb2f620848510915d42653a312",
+    "name": "Kybba",
     "top_track": {
-      "href": "https://open.spotify.com/track/6Fe3Flc9SjE03pqwD6PVQl",
-      "name": "Amber"
-    }
-  },
-  {
-    "followers": 83,
-    "genre": "rap",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/6ZZtQbYY3XORHN4szoFkdQ",
-    "id": "6ZZtQbYY3XORHN4szoFkdQ",
-    "image": "",
-    "name": "Gene Ramey",
-    "top_track": {
-      "href": "https://open.spotify.com/track/6fB1hsqY8nqXeelhybKDiQ",
-      "name": "St. James Infirmary"
+      "href": "https://open.spotify.com/track/0ExNALbmBpY7IAZ2dzupnv",
+      "name": "Se Le Ve"
     }
   }
 ]
