@@ -1,53 +1,46 @@
 [
   {
-    "followers": 158411,
-    "genre": "classical",
-    "genres": [
-      "orchestral",
-      "classical"
-    ],
-    "href": "https://open.spotify.com/artist/2oQJQUIpJFFnfKvHJA0xBu",
-    "id": "2oQJQUIpJFFnfKvHJA0xBu",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb8c6007c4950dd2361e50be9a",
-    "name": "The City of Prague Philharmonic Orchestra",
+    "followers": 20,
+    "genre": "k-pop",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/1fWjmhTO32klEkKfCGgnQb",
+    "id": "1fWjmhTO32klEkKfCGgnQb",
+    "image": "https://i.scdn.co/image/ab67616d0000b273b319c46b3d4bd9eaa949a02c",
+    "name": "Milan Das",
     "top_track": {
-      "href": "https://open.spotify.com/track/5agC6bxSxjqbu1Rt9dQmbg",
-      "name": "Somewhere in My Memory"
+      "href": "https://open.spotify.com/track/0xYuiOm1FtHWlv4UjT9Tt2",
+      "name": "Prem Ke Dor"
     }
   },
   {
-    "followers": 3787213,
+    "followers": 2122647,
     "genre": "country",
-    "genres": [
-      "country",
-      "classic country",
-      "acoustic country",
-      "honky tonk"
-    ],
-    "href": "https://open.spotify.com/artist/0XKOBt59crntr7HQXXO8Yz",
-    "id": "0XKOBt59crntr7HQXXO8Yz",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb3ef457349ecbd1285b4a0d81",
-    "name": "Brooks \u0026 Dunn",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/2yLzlEFtIS0Q9UkyBZdQA7",
+    "id": "2yLzlEFtIS0Q9UkyBZdQA7",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebabb501717aa1717ea4798061",
+    "name": "Jessie Murph",
     "top_track": {
-      "href": "https://open.spotify.com/track/2M38X60UJnupGPbFTkVPNQ",
-      "name": "Neon Moon"
+      "href": "https://open.spotify.com/track/1FhgmMvNlh3nJ1Ldc2eE6H",
+      "name": "High Road (feat. Jessie Murph)"
     }
   },
   {
-    "followers": 353446,
+    "followers": 3922921,
     "genre": "reggae",
     "genres": [
-      "dancehall",
-      "shatta",
-      "moombahton"
+      "reggae",
+      "mpb",
+      "reggae pop",
+      "roots reggae"
     ],
-    "href": "https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA",
-    "id": "5I8OAPN5jY1wvHwpnsRRsA",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb2f620848510915d42653a312",
-    "name": "Kybba",
+    "href": "https://open.spotify.com/artist/4PhdYoQGH8s1xee81dqQOO",
+    "id": "4PhdYoQGH8s1xee81dqQOO",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb764999c0589ff0cb6eedc4f1",
+    "name": "Natiruts",
     "top_track": {
-      "href": "https://open.spotify.com/track/0ExNALbmBpY7IAZ2dzupnv",
-      "name": "Se Le Ve"
+      "href": "https://open.spotify.com/track/5lKHrBigpyKZM6uMvbOGh2",
+      "name": "Sorri, Sou Rei (feat. Claudia Leitte)"
     }
   }
 ]
