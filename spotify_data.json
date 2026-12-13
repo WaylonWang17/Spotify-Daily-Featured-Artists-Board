@@ -1,38 +1,37 @@
 [
   {
-    "followers": 1,
-    "genre": "techno",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/3Bs8qai8NjGp41P0A2Q6ip",
-    "id": "3Bs8qai8NjGp41P0A2Q6ip",
-    "image": "",
-    "name": "Andy Lyon",
-    "top_track": null
-  },
-  {
-    "followers": 2191009,
-    "genre": "folk",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS",
-    "id": "1GmsPCcpKgF9OhlNXjOsbS",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb3f8e736157f7fe8e34dc5f7d",
-    "name": "Lizzy McAlpine",
+    "followers": 5198709,
+    "genre": "metal",
+    "genres": [
+      "progressive metal",
+      "alternative metal",
+      "progressive rock",
+      "metal"
+    ],
+    "href": "https://open.spotify.com/artist/2yEwvVSSSUkcLeSTNyHKh8",
+    "id": "2yEwvVSSSUkcLeSTNyHKh8",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb13f5472b709101616c87cba3",
+    "name": "TOOL",
     "top_track": {
-      "href": "https://open.spotify.com/track/2L9N0zZnd37dwF0clgxMGI",
-      "name": "ceilings"
+      "href": "https://open.spotify.com/track/6AioOohg4bQZFA4jIYQQ2r",
+      "name": "Forty Six \u0026 2"
     }
   },
   {
-    "followers": 36,
-    "genre": "alternative",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/4kjS5eC0smSDzKaTxgAGPW",
-    "id": "4kjS5eC0smSDzKaTxgAGPW",
-    "image": "",
-    "name": "Take My Chances",
+    "followers": 1006180,
+    "genre": "reggae",
+    "genres": [
+      "reggae",
+      "reggae rock",
+      "roots reggae"
+    ],
+    "href": "https://open.spotify.com/artist/2WjvvwAX0mdWwq3aFuUdtc",
+    "id": "2WjvvwAX0mdWwq3aFuUdtc",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb16febf5ca93319f602000b58",
+    "name": "Rebelution",
     "top_track": {
-      "href": "https://open.spotify.com/track/56WZHeCZwY2RXf2fQHOQbR",
-      "name": "Handy With The Tongue Sword"
+      "href": "https://open.spotify.com/track/3sCJdBOBep5fteqYheCsON",
+      "name": "Attention Span"
     }
   }
 ]
