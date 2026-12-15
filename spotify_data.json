@@ -1,37 +1,36 @@
 [
   {
-    "followers": 5198709,
-    "genre": "metal",
+    "followers": 8492464,
+    "genre": "latin",
     "genres": [
-      "progressive metal",
-      "alternative metal",
-      "progressive rock",
-      "metal"
+      "reggaeton",
+      "trap latino"
     ],
-    "href": "https://open.spotify.com/artist/2yEwvVSSSUkcLeSTNyHKh8",
-    "id": "2yEwvVSSSUkcLeSTNyHKh8",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb13f5472b709101616c87cba3",
-    "name": "TOOL",
+    "href": "https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz",
+    "id": "12vb80Km0Ew53ABfJOepVz",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebda3f48cf2309aacaab0edce2",
+    "name": "Ñengo Flow",
     "top_track": {
-      "href": "https://open.spotify.com/track/6AioOohg4bQZFA4jIYQQ2r",
-      "name": "Forty Six \u0026 2"
+      "href": "https://open.spotify.com/track/1YAWMfsmduIrpqrjP45pFn",
+      "name": "FOREVER TU GANTEL"
     }
   },
   {
-    "followers": 1006180,
-    "genre": "reggae",
+    "followers": 9010683,
+    "genre": "metal",
     "genres": [
-      "reggae",
-      "reggae rock",
-      "roots reggae"
+      "metal",
+      "glam metal",
+      "heavy metal",
+      "hard rock"
     ],
-    "href": "https://open.spotify.com/artist/2WjvvwAX0mdWwq3aFuUdtc",
-    "id": "2WjvvwAX0mdWwq3aFuUdtc",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb16febf5ca93319f602000b58",
-    "name": "Rebelution",
+    "href": "https://open.spotify.com/artist/6ZLTlhejhndI4Rh53vYhrY",
+    "id": "6ZLTlhejhndI4Rh53vYhrY",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebbe40717ab20a580f15ad3967",
+    "name": "Ozzy Osbourne",
     "top_track": {
-      "href": "https://open.spotify.com/track/3sCJdBOBep5fteqYheCsON",
-      "name": "Attention Span"
+      "href": "https://open.spotify.com/track/7ACxUo21jtTHzy7ZEV56vU",
+      "name": "Crazy Train"
     }
   }
 ]
