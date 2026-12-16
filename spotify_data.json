@@ -1,51 +1,27 @@
 [
   {
-    "followers": 1309110,
-    "genre": "country",
-    "genres": [
-      "country",
-      "red dirt",
-      "country rock",
-      "texas country"
-    ],
-    "href": "https://open.spotify.com/artist/3444S3C4U9Ts86BnCtSPRV",
-    "id": "3444S3C4U9Ts86BnCtSPRV",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb23c075f197fe14ab3e1347f9",
-    "name": "Treaty Oak Revival",
-    "top_track": {
-      "href": "https://open.spotify.com/track/6ybZUqlfk938oS6WeBmDab",
-      "name": "Missed Call"
-    }
-  },
-  {
-    "followers": 36,
-    "genre": "alternative",
+    "followers": 1,
+    "genre": "techno",
     "genres": [],
-    "href": "https://open.spotify.com/artist/4kjS5eC0smSDzKaTxgAGPW",
-    "id": "4kjS5eC0smSDzKaTxgAGPW",
+    "href": "https://open.spotify.com/artist/3Bs8qai8NjGp41P0A2Q6ip",
+    "id": "3Bs8qai8NjGp41P0A2Q6ip",
     "image": "",
-    "name": "Take My Chances",
-    "top_track": {
-      "href": "https://open.spotify.com/track/56WZHeCZwY2RXf2fQHOQbR",
-      "name": "Handy With The Tongue Sword"
-    }
+    "name": "Andy Lyon",
+    "top_track": null
   },
   {
-    "followers": 183183,
-    "genre": "classical",
+    "followers": 9732885,
+    "genre": "hip hop",
     "genres": [
-      "classical",
-      "opera",
-      "orchestral",
-      "concerto"
+      "melodic rap"
     ],
-    "href": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ",
-    "id": "003f4bk13c6Q3gAUXv7dGJ",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb4bb5eb0860d831455fab32b6",
-    "name": "Wiener Philharmoniker",
+    "href": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I",
+    "id": "31W5EY0aAly4Qieq6OFu6I",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb4d59ead49c9a6432036b3cc6",
+    "name": "A Boogie Wit da Hoodie",
     "top_track": {
-      "href": "https://open.spotify.com/track/02EjNQRJohFLY4NaXiFdH1",
-      "name": "Symphony No. 5 in C Minor, Op. 67: I. Allegro con brio"
+      "href": "https://open.spotify.com/track/1f5cbQtDrykjarZVrShaDI",
+      "name": "Drowning (feat. Kodak Black)"
     }
   }
 ]
