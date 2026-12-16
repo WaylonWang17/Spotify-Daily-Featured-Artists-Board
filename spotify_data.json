@@ -1,36 +1,51 @@
 [
   {
-    "followers": 8492464,
-    "genre": "latin",
+    "followers": 1309110,
+    "genre": "country",
     "genres": [
-      "reggaeton",
-      "trap latino"
+      "country",
+      "red dirt",
+      "country rock",
+      "texas country"
     ],
-    "href": "https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz",
-    "id": "12vb80Km0Ew53ABfJOepVz",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebda3f48cf2309aacaab0edce2",
-    "name": "Ñengo Flow",
+    "href": "https://open.spotify.com/artist/3444S3C4U9Ts86BnCtSPRV",
+    "id": "3444S3C4U9Ts86BnCtSPRV",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb23c075f197fe14ab3e1347f9",
+    "name": "Treaty Oak Revival",
     "top_track": {
-      "href": "https://open.spotify.com/track/1YAWMfsmduIrpqrjP45pFn",
-      "name": "FOREVER TU GANTEL"
+      "href": "https://open.spotify.com/track/6ybZUqlfk938oS6WeBmDab",
+      "name": "Missed Call"
     }
   },
   {
-    "followers": 9010683,
-    "genre": "metal",
-    "genres": [
-      "metal",
-      "glam metal",
-      "heavy metal",
-      "hard rock"
-    ],
-    "href": "https://open.spotify.com/artist/6ZLTlhejhndI4Rh53vYhrY",
-    "id": "6ZLTlhejhndI4Rh53vYhrY",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebbe40717ab20a580f15ad3967",
-    "name": "Ozzy Osbourne",
+    "followers": 36,
+    "genre": "alternative",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/4kjS5eC0smSDzKaTxgAGPW",
+    "id": "4kjS5eC0smSDzKaTxgAGPW",
+    "image": "",
+    "name": "Take My Chances",
     "top_track": {
-      "href": "https://open.spotify.com/track/7ACxUo21jtTHzy7ZEV56vU",
-      "name": "Crazy Train"
+      "href": "https://open.spotify.com/track/56WZHeCZwY2RXf2fQHOQbR",
+      "name": "Handy With The Tongue Sword"
+    }
+  },
+  {
+    "followers": 183183,
+    "genre": "classical",
+    "genres": [
+      "classical",
+      "opera",
+      "orchestral",
+      "concerto"
+    ],
+    "href": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ",
+    "id": "003f4bk13c6Q3gAUXv7dGJ",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb4bb5eb0860d831455fab32b6",
+    "name": "Wiener Philharmoniker",
+    "top_track": {
+      "href": "https://open.spotify.com/track/02EjNQRJohFLY4NaXiFdH1",
+      "name": "Symphony No. 5 in C Minor, Op. 67: I. Allegro con brio"
     }
   }
 ]
