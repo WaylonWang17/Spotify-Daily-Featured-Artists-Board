@@ -1,52 +1,48 @@
 [
   {
-    "followers": 7008524,
-    "genre": "folk",
+    "followers": 5923845,
+    "genre": "j-pop",
     "genres": [
-      "folk",
-      "indie folk",
-      "folk rock"
+      "pop soul"
     ],
-    "href": "https://open.spotify.com/artist/3gd8FJtBJtkRxdfbTu19U2",
-    "id": "3gd8FJtBJtkRxdfbTu19U2",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb00fe341805b27976b4302be0",
-    "name": "Mumford \u0026 Sons",
+    "href": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW",
+    "id": "00x1fYSGhdqScXBRpSj3DW",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb5c7577ad44daeb7ce4b941a1",
+    "name": "Olivia Dean",
     "top_track": {
-      "href": "https://open.spotify.com/track/2kXjRzwcTZhGLnVjUud8l3",
-      "name": "Little Lion Man"
+      "href": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+      "name": "Man I Need"
     }
   },
   {
-    "followers": 3967008,
-    "genre": "rock",
+    "followers": 6543605,
+    "genre": "metal",
     "genres": [
-      "reggae rock",
-      "ska punk",
-      "ska"
+      "glam metal",
+      "glam rock",
+      "hard rock",
+      "rock"
     ],
-    "href": "https://open.spotify.com/artist/0EdvGhlC1FkGItLOWQzG4J",
-    "id": "0EdvGhlC1FkGItLOWQzG4J",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebe726280500259dbdb97a8be4",
-    "name": "Sublime",
+    "href": "https://open.spotify.com/artist/0cc6vw3VN8YlIcvr1v7tBL",
+    "id": "0cc6vw3VN8YlIcvr1v7tBL",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebab0922f900e6c22b8ef4c01c",
+    "name": "Mötley Crüe",
     "top_track": {
-      "href": "https://open.spotify.com/track/2hnMS47jN0etwvFPzYk11f",
-      "name": "Santeria"
+      "href": "https://open.spotify.com/track/4Yqy0GpeDEXLibWJCZyQew",
+      "name": "Kickstart My Heart"
     }
   },
   {
-    "followers": 8962756,
-    "genre": "latin",
-    "genres": [
-      "grupera",
-      "ranchera"
-    ],
-    "href": "https://open.spotify.com/artist/3YbOSxo85kla7RID8ugnW3",
-    "id": "3YbOSxo85kla7RID8ugnW3",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb282bed40bfeb28455afeeed2",
-    "name": "Los Temerarios",
+    "followers": 29,
+    "genre": "k-pop",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/6uVJEZc4O05OtlV8UpoEb2",
+    "id": "6uVJEZc4O05OtlV8UpoEb2",
+    "image": "",
+    "name": "Shan Debbarma",
     "top_track": {
-      "href": "https://open.spotify.com/track/4MNfkZ8dtva3cjJ2biqnDS",
-      "name": "Ven Porque Te Necesito"
+      "href": "https://open.spotify.com/track/6kpPsQrHmEiIu0KHDv0O09",
+      "name": "Bubagra Bubagra"
     }
   }
 ]
