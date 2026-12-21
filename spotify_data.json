@@ -1,52 +1,30 @@
 [
   {
-    "followers": 1495085,
-    "genre": "metal",
+    "followers": 337792,
+    "genre": "soul",
     "genres": [
-      "emo rap",
-      "trap metal",
-      "horrorcore",
-      "underground hip hop",
-      "cloud rap"
+      "neo soul"
     ],
-    "href": "https://open.spotify.com/artist/4nXOZlYoAD67hF9aUEncMY",
-    "id": "4nXOZlYoAD67hF9aUEncMY",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb339e96f1bb7ff1f7fabc64a6",
-    "name": "Pouya",
+    "href": "https://open.spotify.com/artist/7u6LfVyYpEzMpHLL7jTyvU",
+    "id": "7u6LfVyYpEzMpHLL7jTyvU",
+    "image": "https://i.scdn.co/image/aa89f602bf1630354e7e43a977492634e1f77814",
+    "name": "Dwele",
     "top_track": {
-      "href": "https://open.spotify.com/track/1tm7c4V0kqLiN0XPVnoUcT",
-      "name": "Runnin' Thru the 7th with My Woadies"
+      "href": "https://open.spotify.com/track/2KWKlNrgm3UNE65W6TumF6",
+      "name": "Hold On - Radio Edit"
     }
   },
   {
-    "followers": 64018,
-    "genre": "classical",
-    "genres": [
-      "choral",
-      "christmas"
-    ],
-    "href": "https://open.spotify.com/artist/0qlhpgr87PEG89Jd5iRpxe",
-    "id": "0qlhpgr87PEG89Jd5iRpxe",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb26ac0dfe2c24cac0aa36890f",
-    "name": "John Rutter",
+    "followers": 11278094,
+    "genre": "hip hop",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/45TgXXqMDdF8BkjA83OM7z",
+    "id": "45TgXXqMDdF8BkjA83OM7z",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb8567e8c6d9ed840f2a00b6a7",
+    "name": "Rod Wave",
     "top_track": {
-      "href": "https://open.spotify.com/track/6FWdlAMD4NizpyuiEAPhGH",
-      "name": "Candlelight Carol (Version for Harp \u0026 String Quartet)"
-    }
-  },
-  {
-    "followers": 5446239,
-    "genre": "j-pop",
-    "genres": [
-      "j-pop"
-    ],
-    "href": "https://open.spotify.com/artist/6bDWAcdtVR3WHz2xtiIPUi",
-    "id": "6bDWAcdtVR3WHz2xtiIPUi",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebadf53c59da1a6d161a55f6d4",
-    "name": "Fujii Kaze",
-    "top_track": {
-      "href": "https://open.spotify.com/track/0o9zmvc5f3EFApU52PPIyW",
-      "name": "Shinunoga E-Wa"
+      "href": "https://open.spotify.com/track/0U60hgxzGit7juEuHul2y3",
+      "name": "25"
     }
   }
 ]
