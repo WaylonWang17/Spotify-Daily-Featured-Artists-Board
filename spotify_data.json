@@ -1,53 +1,43 @@
 [
   {
-    "followers": 184169,
-    "genre": "classical",
+    "followers": 763392,
+    "genre": "folk",
     "genres": [
-      "classical",
-      "opera",
-      "orchestral",
-      "concerto"
+      "christmas"
     ],
-    "href": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ",
-    "id": "003f4bk13c6Q3gAUXv7dGJ",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb4bb5eb0860d831455fab32b6",
-    "name": "Wiener Philharmoniker",
+    "href": "https://open.spotify.com/artist/3CIRif6ZAedT7kZSPvj2A4",
+    "id": "3CIRif6ZAedT7kZSPvj2A4",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb40a191c72af5297781399fa1",
+    "name": "She \u0026 Him",
     "top_track": {
-      "href": "https://open.spotify.com/track/02EjNQRJohFLY4NaXiFdH1",
-      "name": "Symphony No. 5 in C Minor, Op. 67: I. Allegro con brio"
+      "href": "https://open.spotify.com/track/0myRViRgmQ3J8izICXEAVO",
+      "name": "I Thought I Saw Your Face Today"
     }
   },
   {
-    "followers": 7091164,
-    "genre": "latin",
-    "genres": [
-      "corridos tumbados",
-      "sad sierreño",
-      "corrido",
-      "sierreño",
-      "música mexicana",
-      "corridos bélicos"
-    ],
-    "href": "https://open.spotify.com/artist/0XeEobZplHxzM9QzFQWLiR",
-    "id": "0XeEobZplHxzM9QzFQWLiR",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebefb9255bbd0acdcd6a32accb",
-    "name": "Eslabon Armado",
-    "top_track": {
-      "href": "https://open.spotify.com/track/3qQbCzHBycnDpGskqOWY0E",
-      "name": "Ella Baila Sola"
-    }
-  },
-  {
-    "followers": 8426415,
-    "genre": "dance",
+    "followers": 17504085,
+    "genre": "rock",
     "genres": [],
-    "href": "https://open.spotify.com/artist/4npEfmQ6YuiwW1GpUmaq3F",
-    "id": "4npEfmQ6YuiwW1GpUmaq3F",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebeeb78278ee29fb6bfb9010f7",
-    "name": "Ava Max",
+    "href": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+    "id": "3PhoLpVuITZKcymswpck5b",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb0dc33a1c53bb58a84b45d6a7",
+    "name": "Elton John",
     "top_track": {
-      "href": "https://open.spotify.com/track/7DnAm9FOTWE3cUvso43HhI",
-      "name": "Sweet but Psycho"
+      "href": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
+      "name": "Step Into Christmas - Remastered 1995"
+    }
+  },
+  {
+    "followers": 1744435,
+    "genre": "soul",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/3hv9jJF3adDNsBSIQDqcjp",
+    "id": "3hv9jJF3adDNsBSIQDqcjp",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb105cc9628c315b29d299fbb4",
+    "name": "Mark Ronson",
+    "top_track": {
+      "href": "https://open.spotify.com/track/32OlwWuMpZ6b0aN2RZOeMS",
+      "name": "Uptown Funk (feat. Bruno Mars)"
     }
   }
 ]
