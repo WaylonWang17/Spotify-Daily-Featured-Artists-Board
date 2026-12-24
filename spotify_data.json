@@ -1,43 +1,45 @@
 [
   {
-    "followers": 763392,
-    "genre": "folk",
+    "followers": 1243470,
+    "genre": "country",
     "genres": [
-      "christmas"
+      "country"
     ],
-    "href": "https://open.spotify.com/artist/3CIRif6ZAedT7kZSPvj2A4",
-    "id": "3CIRif6ZAedT7kZSPvj2A4",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb40a191c72af5297781399fa1",
-    "name": "She \u0026 Him",
+    "href": "https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a",
+    "id": "08GfvCW09pv2QP4y9sle2a",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb3cee164a9017847b35ebcf32",
+    "name": "Sam Barber",
     "top_track": {
-      "href": "https://open.spotify.com/track/0myRViRgmQ3J8izICXEAVO",
-      "name": "I Thought I Saw Your Face Today"
+      "href": "https://open.spotify.com/track/1KZG1H1OCugGqIRmk1wF9m",
+      "name": "Indigo (feat. Avery Anna)"
     }
   },
   {
-    "followers": 17504085,
-    "genre": "rock",
+    "followers": 13038193,
+    "genre": "r\u0026b",
     "genres": [],
-    "href": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
-    "id": "3PhoLpVuITZKcymswpck5b",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb0dc33a1c53bb58a84b45d6a7",
-    "name": "Elton John",
+    "href": "https://open.spotify.com/artist/6XpaIBNiVzIetEPCWDvAFP",
+    "id": "6XpaIBNiVzIetEPCWDvAFP",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebcd9f60ab57585bf3b77ecc51",
+    "name": "Whitney Houston",
     "top_track": {
-      "href": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
-      "name": "Step Into Christmas - Remastered 1995"
+      "href": "https://open.spotify.com/track/2tUBqZG2AbRi7Q0BIrVrEj",
+      "name": "I Wanna Dance with Somebody (Who Loves Me)"
     }
   },
   {
-    "followers": 1744435,
-    "genre": "soul",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/3hv9jJF3adDNsBSIQDqcjp",
-    "id": "3hv9jJF3adDNsBSIQDqcjp",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb105cc9628c315b29d299fbb4",
-    "name": "Mark Ronson",
+    "followers": 874957,
+    "genre": "blues",
+    "genres": [
+      "blues"
+    ],
+    "href": "https://open.spotify.com/artist/4KDyYWR7IpxZ7xrdYbKrqY",
+    "id": "4KDyYWR7IpxZ7xrdYbKrqY",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebe86f788af4e127154da1257f",
+    "name": "Bonnie Raitt",
     "top_track": {
-      "href": "https://open.spotify.com/track/32OlwWuMpZ6b0aN2RZOeMS",
-      "name": "Uptown Funk (feat. Bruno Mars)"
+      "href": "https://open.spotify.com/track/69uJi5QsBtqlYkGURTBli8",
+      "name": "I Can't Make You Love Me"
     }
   }
 ]
