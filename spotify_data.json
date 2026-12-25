@@ -1,45 +1,30 @@
 [
   {
-    "followers": 1243470,
-    "genre": "country",
-    "genres": [
-      "country"
-    ],
-    "href": "https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a",
-    "id": "08GfvCW09pv2QP4y9sle2a",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb3cee164a9017847b35ebcf32",
-    "name": "Sam Barber",
-    "top_track": {
-      "href": "https://open.spotify.com/track/1KZG1H1OCugGqIRmk1wF9m",
-      "name": "Indigo (feat. Avery Anna)"
-    }
-  },
-  {
-    "followers": 13038193,
-    "genre": "r\u0026b",
+    "followers": 19,
+    "genre": "k-pop",
     "genres": [],
-    "href": "https://open.spotify.com/artist/6XpaIBNiVzIetEPCWDvAFP",
-    "id": "6XpaIBNiVzIetEPCWDvAFP",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebcd9f60ab57585bf3b77ecc51",
-    "name": "Whitney Houston",
+    "href": "https://open.spotify.com/artist/3wdETxZ5dTw0Lk4uoRHsQV",
+    "id": "3wdETxZ5dTw0Lk4uoRHsQV",
+    "image": "https://i.scdn.co/image/ab67616d0000b2733240d28eb1f2261730bb4496",
+    "name": "Ps Negi",
     "top_track": {
-      "href": "https://open.spotify.com/track/2tUBqZG2AbRi7Q0BIrVrEj",
-      "name": "I Wanna Dance with Somebody (Who Loves Me)"
+      "href": "https://open.spotify.com/track/2HgqxQFzkYYkp7SZqDIZYC",
+      "name": "Sheela Kin"
     }
   },
   {
-    "followers": 874957,
-    "genre": "blues",
+    "followers": 8883102,
+    "genre": "hip hop",
     "genres": [
-      "blues"
+      "trap soul"
     ],
-    "href": "https://open.spotify.com/artist/4KDyYWR7IpxZ7xrdYbKrqY",
-    "id": "4KDyYWR7IpxZ7xrdYbKrqY",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebe86f788af4e127154da1257f",
-    "name": "Bonnie Raitt",
+    "href": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq",
+    "id": "7c0XG5cIJTrrAgEC3ULPiq",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb4ef6e245168c33922bc6df1a",
+    "name": "Ty Dolla $ign",
     "top_track": {
-      "href": "https://open.spotify.com/track/69uJi5QsBtqlYkGURTBli8",
-      "name": "I Can't Make You Love Me"
+      "href": "https://open.spotify.com/track/7t2bFihaDvhIrd2gn2CWJO",
+      "name": "Or Nah (feat. The Weeknd, Wiz Khalifa \u0026 DJ Mustard) - Remix"
     }
   }
 ]
