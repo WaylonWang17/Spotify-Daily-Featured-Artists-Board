@@ -1,30 +1,33 @@
 [
   {
-    "followers": 19,
-    "genre": "k-pop",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/3wdETxZ5dTw0Lk4uoRHsQV",
-    "id": "3wdETxZ5dTw0Lk4uoRHsQV",
-    "image": "https://i.scdn.co/image/ab67616d0000b2733240d28eb1f2261730bb4496",
-    "name": "Ps Negi",
+    "followers": 2833438,
+    "genre": "reggae",
+    "genres": [
+      "dancehall",
+      "soca",
+      "ragga",
+      "reggae"
+    ],
+    "href": "https://open.spotify.com/artist/2NUz5P42WqkxilbI8ocN76",
+    "id": "2NUz5P42WqkxilbI8ocN76",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebeadbfa3e0cf2f3d2a545385c",
+    "name": "Vybz Kartel",
     "top_track": {
-      "href": "https://open.spotify.com/track/2HgqxQFzkYYkp7SZqDIZYC",
-      "name": "Sheela Kin"
+      "href": "https://open.spotify.com/track/0btB1fHGwvipD4IUmyh1vL",
+      "name": "Fever"
     }
   },
   {
-    "followers": 8883102,
-    "genre": "hip hop",
-    "genres": [
-      "trap soul"
-    ],
-    "href": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq",
-    "id": "7c0XG5cIJTrrAgEC3ULPiq",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb4ef6e245168c33922bc6df1a",
-    "name": "Ty Dolla $ign",
+    "followers": 11122119,
+    "genre": "r\u0026b",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM",
+    "id": "1U1el3k54VvEUzo3ybLPlM",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb37cfef7964da2f1b983b0279",
+    "name": "Kali Uchis",
     "top_track": {
-      "href": "https://open.spotify.com/track/7t2bFihaDvhIrd2gn2CWJO",
-      "name": "Or Nah (feat. The Weeknd, Wiz Khalifa \u0026 DJ Mustard) - Remix"
+      "href": "https://open.spotify.com/track/6tDDoYIxWvMLTdKpjFkc1B",
+      "name": "telepatía"
     }
   }
 ]
