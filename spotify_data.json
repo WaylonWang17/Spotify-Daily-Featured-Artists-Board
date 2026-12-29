@@ -1,41 +1,33 @@
 [
   {
-    "followers": 3709123,
-    "genre": "r\u0026b",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz",
-    "id": "7eKkW1zo5uzW8kUntiiBvz",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb9f6f7c2d12975d2a4b3a0fd8",
-    "name": "Malcolm Todd",
+    "followers": 1842492,
+    "genre": "blues",
+    "genres": [
+      "soft rock"
+    ],
+    "href": "https://open.spotify.com/artist/0FI0kxP0BWurTz8cB8BBug",
+    "id": "0FI0kxP0BWurTz8cB8BBug",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb94b957255b1e4d4ddcc470ce",
+    "name": "Mark Knopfler",
     "top_track": {
-      "href": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
-      "name": "Earrings"
+      "href": "https://open.spotify.com/track/1RVZH0clK31T3qB4eZykLp",
+      "name": "What It Is"
     }
   },
   {
-    "followers": 60650125,
-    "genre": "soul",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm",
-    "id": "3fMbdgg4jU18AjLCKBhRSm",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
-    "name": "Michael Jackson",
+    "followers": 1094568,
+    "genre": "country",
+    "genres": [
+      "country",
+      "honky tonk"
+    ],
+    "href": "https://open.spotify.com/artist/4FGPzWzgjURDNT7JQ8pYgH",
+    "id": "4FGPzWzgjURDNT7JQ8pYgH",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb72a213bdf3a6c7cea7b26014",
+    "name": "Zach Top",
     "top_track": {
-      "href": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
-      "name": "Billie Jean"
-    }
-  },
-  {
-    "followers": 1564656,
-    "genre": "punk",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/1g1yxsNVPhMUl9GrMjEb2o",
-    "id": "1g1yxsNVPhMUl9GrMjEb2o",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebe7307e9f17a33d20de1688ae",
-    "name": "Plain White T's",
-    "top_track": {
-      "href": "https://open.spotify.com/track/4RCWB3V8V0dignt99LZ8vH",
-      "name": "Hey There Delilah"
+      "href": "https://open.spotify.com/track/3t6gUcGYLrUuqwpXjOFWQc",
+      "name": "I Never Lie"
     }
   }
 ]
