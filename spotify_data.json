@@ -1,33 +1,28 @@
 [
   {
-    "followers": 1842492,
-    "genre": "blues",
-    "genres": [
-      "soft rock"
-    ],
-    "href": "https://open.spotify.com/artist/0FI0kxP0BWurTz8cB8BBug",
-    "id": "0FI0kxP0BWurTz8cB8BBug",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb94b957255b1e4d4ddcc470ce",
-    "name": "Mark Knopfler",
+    "followers": 3724438,
+    "genre": "r\u0026b",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz",
+    "id": "7eKkW1zo5uzW8kUntiiBvz",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb9f6f7c2d12975d2a4b3a0fd8",
+    "name": "Malcolm Todd",
     "top_track": {
-      "href": "https://open.spotify.com/track/1RVZH0clK31T3qB4eZykLp",
-      "name": "What It Is"
+      "href": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
+      "name": "Earrings"
     }
   },
   {
-    "followers": 1094568,
-    "genre": "country",
-    "genres": [
-      "country",
-      "honky tonk"
-    ],
-    "href": "https://open.spotify.com/artist/4FGPzWzgjURDNT7JQ8pYgH",
-    "id": "4FGPzWzgjURDNT7JQ8pYgH",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb72a213bdf3a6c7cea7b26014",
-    "name": "Zach Top",
+    "followers": 6490796,
+    "genre": "dance",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8",
+    "id": "2RdwBSPQiwcmiDo9kixcl8",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebf0789cd783c20985ec3deb4e",
+    "name": "Pharrell Williams",
     "top_track": {
-      "href": "https://open.spotify.com/track/3t6gUcGYLrUuqwpXjOFWQc",
-      "name": "I Never Lie"
+      "href": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH",
+      "name": "Happy - From \"Despicable Me 2\""
     }
   }
 ]
