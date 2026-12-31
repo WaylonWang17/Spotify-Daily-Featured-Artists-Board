@@ -1,28 +1,48 @@
 [
   {
-    "followers": 3724438,
-    "genre": "r\u0026b",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz",
-    "id": "7eKkW1zo5uzW8kUntiiBvz",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb9f6f7c2d12975d2a4b3a0fd8",
-    "name": "Malcolm Todd",
+    "followers": 49970674,
+    "genre": "hip hop",
+    "genres": [
+      "hip hop",
+      "west coast hip hop"
+    ],
+    "href": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg",
+    "id": "2YZyLoL8N0Wb9xBt1NhZWg",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb39ba6dcd4355c03de0b50918",
+    "name": "Kendrick Lamar",
     "top_track": {
-      "href": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
-      "name": "Earrings"
+      "href": "https://open.spotify.com/track/3GCdLUSnKSMJhs4Tj6CV3s",
+      "name": "All The Stars (with SZA) - From \"Black Panther: The Album\""
     }
   },
   {
-    "followers": 6490796,
-    "genre": "dance",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8",
-    "id": "2RdwBSPQiwcmiDo9kixcl8",
-    "image": "https://i.scdn.co/image/ab6761610000e5ebf0789cd783c20985ec3deb4e",
-    "name": "Pharrell Williams",
+    "followers": 4437570,
+    "genre": "classical",
+    "genres": [
+      "neoclassical",
+      "contemporary classical",
+      "classical"
+    ],
+    "href": "https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj",
+    "id": "2uFUBdaVGtyMqckSeCl0Qj",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb194e3f91e6c0c81e82ba4328",
+    "name": "Ludovico Einaudi",
     "top_track": {
-      "href": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH",
-      "name": "Happy - From \"Despicable Me 2\""
+      "href": "https://open.spotify.com/track/1BncfTJAWxrsxyT9culBrj",
+      "name": "Experience"
+    }
+  },
+  {
+    "followers": 19,
+    "genre": "k-pop",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/3wdETxZ5dTw0Lk4uoRHsQV",
+    "id": "3wdETxZ5dTw0Lk4uoRHsQV",
+    "image": "https://i.scdn.co/image/ab67616d0000b2733240d28eb1f2261730bb4496",
+    "name": "Ps Negi",
+    "top_track": {
+      "href": "https://open.spotify.com/track/2HgqxQFzkYYkp7SZqDIZYC",
+      "name": "Sheela Kin"
     }
   }
 ]
