@@ -1,48 +1,28 @@
 [
   {
-    "followers": 49970674,
-    "genre": "hip hop",
-    "genres": [
-      "hip hop",
-      "west coast hip hop"
-    ],
-    "href": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg",
-    "id": "2YZyLoL8N0Wb9xBt1NhZWg",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb39ba6dcd4355c03de0b50918",
-    "name": "Kendrick Lamar",
-    "top_track": {
-      "href": "https://open.spotify.com/track/3GCdLUSnKSMJhs4Tj6CV3s",
-      "name": "All The Stars (with SZA) - From \"Black Panther: The Album\""
-    }
-  },
-  {
-    "followers": 4437570,
-    "genre": "classical",
-    "genres": [
-      "neoclassical",
-      "contemporary classical",
-      "classical"
-    ],
-    "href": "https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj",
-    "id": "2uFUBdaVGtyMqckSeCl0Qj",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb194e3f91e6c0c81e82ba4328",
-    "name": "Ludovico Einaudi",
-    "top_track": {
-      "href": "https://open.spotify.com/track/1BncfTJAWxrsxyT9culBrj",
-      "name": "Experience"
-    }
-  },
-  {
-    "followers": 19,
-    "genre": "k-pop",
+    "followers": 2617401,
+    "genre": "indie",
     "genres": [],
-    "href": "https://open.spotify.com/artist/3wdETxZ5dTw0Lk4uoRHsQV",
-    "id": "3wdETxZ5dTw0Lk4uoRHsQV",
-    "image": "https://i.scdn.co/image/ab67616d0000b2733240d28eb1f2261730bb4496",
-    "name": "Ps Negi",
+    "href": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25",
+    "id": "6ltzsmQQbmdoHHbLZ4ZN25",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb0d4d3bb72e9375017fd94f71",
+    "name": "Lord Huron",
     "top_track": {
-      "href": "https://open.spotify.com/track/2HgqxQFzkYYkp7SZqDIZYC",
-      "name": "Sheela Kin"
+      "href": "https://open.spotify.com/track/5yJaXWIErrrsjQ3J0eR5aK",
+      "name": "The Night We Met"
+    }
+  },
+  {
+    "followers": 169005600,
+    "genre": "pop",
+    "genres": [],
+    "href": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02",
+    "id": "06HL4z0CvFAxyc27GXpf02",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
+    "name": "Taylor Swift",
+    "top_track": {
+      "href": "https://open.spotify.com/track/53iuhJlwXhSER5J2IYYv1W",
+      "name": "The Fate of Ophelia"
     }
   }
 ]
