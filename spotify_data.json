@@ -1,28 +1,30 @@
 [
   {
-    "followers": 2617401,
-    "genre": "indie",
-    "genres": [],
-    "href": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25",
-    "id": "6ltzsmQQbmdoHHbLZ4ZN25",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb0d4d3bb72e9375017fd94f71",
-    "name": "Lord Huron",
+    "followers": 8916380,
+    "genre": "hip hop",
+    "genres": [
+      "trap soul"
+    ],
+    "href": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq",
+    "id": "7c0XG5cIJTrrAgEC3ULPiq",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb4ef6e245168c33922bc6df1a",
+    "name": "Ty Dolla $ign",
     "top_track": {
-      "href": "https://open.spotify.com/track/5yJaXWIErrrsjQ3J0eR5aK",
-      "name": "The Night We Met"
+      "href": "https://open.spotify.com/track/7t2bFihaDvhIrd2gn2CWJO",
+      "name": "Or Nah (feat. The Weeknd, Wiz Khalifa \u0026 DJ Mustard) - Remix"
     }
   },
   {
-    "followers": 169005600,
-    "genre": "pop",
+    "followers": 20809259,
+    "genre": "dance",
     "genres": [],
-    "href": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02",
-    "id": "06HL4z0CvFAxyc27GXpf02",
-    "image": "https://i.scdn.co/image/ab6761610000e5eb12184bdd29403de54cb9d9c7",
-    "name": "Taylor Swift",
+    "href": "https://open.spotify.com/artist/26dSoYclwsYLMAKD3tpOr4",
+    "id": "26dSoYclwsYLMAKD3tpOr4",
+    "image": "https://i.scdn.co/image/ab6761610000e5eba82576e3d9f02b310e15a262",
+    "name": "Britney Spears",
     "top_track": {
-      "href": "https://open.spotify.com/track/53iuhJlwXhSER5J2IYYv1W",
-      "name": "The Fate of Ophelia"
+      "href": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM",
+      "name": "My Only Wish (This Year)"
     }
   }
 ]
